@@ -1,10 +1,10 @@
 # Template for Casks/hyprdarwin.rb in BruceChanJianLe/homebrew-hyprdarwin.
-# .github/workflows/release.yml fills in 0.3.2 and 779656e23f0111c100d744583399da66280bc7e37f015900932e460e4c2aae7f with
+# .github/workflows/release.yml fills in 0.4.0 and 9fb16904390b410484513076df31a86fae48c74e29b195dfe7371956834f04ff with
 # scripts/render-cask.sh and commits the result to the tap; do not edit the
 # tap's copy by hand.
 cask "hyprdarwin" do
-  version "0.3.2"
-  sha256 "779656e23f0111c100d744583399da66280bc7e37f015900932e460e4c2aae7f"
+  version "0.4.0"
+  sha256 "9fb16904390b410484513076df31a86fae48c74e29b195dfe7371956834f04ff"
 
   url "https://github.com/BruceChanJianLe/hyprdarwin/releases/download/v#{version}/hyprdarwin-#{version}.zip"
   name "hyprdarwin"
@@ -23,10 +23,10 @@ cask "hyprdarwin" do
   binary "#{appdir}/hyprdarwin.app/Contents/MacOS/hyprdarwinctl"
 
   # Self-signed, not notarized: without this Gatekeeper refuses to open it.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args:         ["-dr", "com.apple.quarantine", "#{appdir}/hyprdarwin.app"],
-                   must_succeed: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/hyprdarwin.app"],
+        must_succeed: false
   end
 
   uninstall quit: "io.github.brucechanjianle.hyprdarwin"
