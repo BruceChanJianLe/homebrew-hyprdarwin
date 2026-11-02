@@ -1,10 +1,10 @@
 # Template for Casks/hyprdarwin.rb in BruceChanJianLe/homebrew-hyprdarwin.
-# .github/workflows/release.yml fills in 0.4.0 and 9fb16904390b410484513076df31a86fae48c74e29b195dfe7371956834f04ff with
+# .github/workflows/release.yml fills in 0.4.1 and d4bb4dada215cd15a7372046268aa8e2eaea811aac7c0e4c9959ab917400b188 with
 # scripts/render-cask.sh and commits the result to the tap; do not edit the
 # tap's copy by hand.
 cask "hyprdarwin" do
-  version "0.4.0"
-  sha256 "9fb16904390b410484513076df31a86fae48c74e29b195dfe7371956834f04ff"
+  version "0.4.1"
+  sha256 "d4bb4dada215cd15a7372046268aa8e2eaea811aac7c0e4c9959ab917400b188"
 
   url "https://github.com/BruceChanJianLe/hyprdarwin/releases/download/v#{version}/hyprdarwin-#{version}.zip"
   name "hyprdarwin"
