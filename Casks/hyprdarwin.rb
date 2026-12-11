@@ -3,8 +3,8 @@
 # with scripts/render-cask.sh and commits the result to the tap; do not edit
 # the tap's copy by hand.
 cask "hyprdarwin" do
-  version "0.4.3"
-  sha256 "5adcbdcdcd775138d628f60a924c32b46036897de3009da931428fabb0650ced"
+  version "0.4.4"
+  sha256 "a0dcb8cbfdbd11dbc0219f5464a16ab6da43fe8016109d82ee88d23136899275"
 
   url "https://github.com/BruceChanJianLe/hyprdarwin/releases/download/v#{version}/hyprdarwin-#{version}.zip"
   name "hyprdarwin"
